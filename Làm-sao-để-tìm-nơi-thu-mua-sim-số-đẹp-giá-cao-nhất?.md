@@ -45,8 +45,4 @@ https://simsogiare.joomla.com/
 https://about.me/simsogiare.com
 https://www.instagram.com/simsogiarecom/
 https://www.behance.net/simsogiarefd30
-https://vi.gravatar.com/simsogiarecom
-https://profiles.wordpress.org/simsogiarecom
-http://simsgir.doodlekit.com/
 http://www.scoop.it/t/sim-so-dep
-http://simsogiare581.weebly.com/
