@@ -6,7 +6,8 @@ Hãy đọc bài viết dưới đây để biết thêm chi tiết tai : [https
 
 ## Lưu ý các loại sim số đẹp cần thu mua
 
-Simsogiare.com là cửa hàng mua bán sim số đẹp nên với các dạng sản phẩm sim quý đều là đối tượng mua bán của chúng tôi. Tuy nhiên, không phải loại sim nào cũng hợp lệ. Theo đó, sim không hợp lệ sẽ không thể tiến hành **thu mua sim số đẹp** được. Vì vậy, bạn cần lưu ý những điều sau: 
+Simsogiare.com là cửa hàng mua bán sim số đẹp nên với các dạng sản phẩm sim quý đều là đối tượng mua bán của chúng tôi. Tuy nhiên, không phải loại sim nào cũng hợp lệ. Theo đó, sim không hợp lệ sẽ không thể tiến hành **thu mua sim số đẹp** được. Vì vậy, bạn cần lưu ý những điều sau:
+
 Tìm hiểu thêm dịch vụ cầm sim tại : [https://www.simsogiare.com/tin-tuc-va-su-kien/cam-sim-so-dep-uy-tin-tai-ha-noi](https://www.simsogiare.com/tin-tuc-va-su-kien/cam-sim-so-dep-uy-tin-tai-ha-noi)
 
 + Yêu cầu chiếc sim phải được nhân viên của chúng tôi định giá trên 5 triệu đồng
