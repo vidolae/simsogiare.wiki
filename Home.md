@@ -21,14 +21,16 @@ Bằng những kinh nghiệm đã chia sẻ, chúng tôi khẩn thiết nói l�
 Hotline: 0909.234.234 - 0919.234.234
 
 https://twitter.com/simsogiarecom
+
 https://simsogiare.tumblr.com/
+
 https://www.facebook.com/simsogiarevietnam/
+
 https://www.linkedin.com/in/simsogiare/
+
 https://www.pinterest.com/simsogiare/
+
 https://plus.google.com/u/0/+Nguy%E1%BB%85nAnhTu%E1%BA%A5nsim
-https://simsogiare.joomla.com/
-https://www.instagram.com/simsogiarecom/
-http://simsgir.doodlekit.com/
+
 http://www.scoop.it/t/sim-so-dep
-http://simsogiare581.weebly.com/
-https://simsogiare.jimdo.com/
+
