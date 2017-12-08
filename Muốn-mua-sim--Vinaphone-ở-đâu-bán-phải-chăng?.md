@@ -2,7 +2,7 @@
 
 Theo quan niệm của nhiều người, những sim này sẽ mang lại nhiều may mắn, tài lộc cho chủ nhân, giúp họ dễ dàng thăng quan tiến chức, có được nhiều thành công, may mắn trong cuộc sống. Đặc biệt là dòng sim phong thủy theo cung mệnh của từng người sẽ càng đem lại nhiều may mắn, bình an cho người sở hữu, bởi nó có các yếu tố tương sinh phù hợp với cung mệnh người chủ, hỗ trợ và củng cố sự phát triển vững chắc trong sự nghiệp cũng như trong cuộc sống của họ. Ngoài ra, việc sở hữu một số sim đẹp cũng là cách để bạn gây ấn tượng mạnh với người khác và nâng tầm đẳng cấp của bạn trong mắt người đối diện. Nhiều người ngàu ngày mê công nghệ, chờ đợi những sản phẩm chất lượng, đẳng cấp nhất xuất hiện trên thị trường để “tậu” cho bằng được chiếc sim số đẹp. Tuy nhiên cũng có những người chỉ chủ ý “cái ruột” bên trong thôi. Người ta nghĩ rằng, điện thoại đẹp không có nghĩa là bền vững và theo mình mãi mãi, một chiếc sim số đẹp mới mang đẳng cấp vượt thời gian.
 
-Tham khảo them [https://github.com/vidolae/simsogiare/wiki/V%C3%AC-sao-mua-sim-tr%E1%BA%A3-g%C3%B3p-%C4%91%C6%B0%E1%BB%A3c-kh%C3%A1ch-h%C3%A0ng-%C6%B0a-th%C3%ADch%3F](mua sim trả góp)
+Tham khảo thêm [mua sim trả góp](https://github.com/vidolae/simsogiare/wiki/V%C3%AC-sao-mua-sim-tr%E1%BA%A3-g%C3%B3p-%C4%91%C6%B0%E1%BB%A3c-kh%C3%A1ch-h%C3%A0ng-%C6%B0a-th%C3%ADch%3F)
 
 ## Mua sim Vinaphone số đẹp ở đâu bán giá rẻ?
 
