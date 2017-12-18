@@ -2,7 +2,7 @@ Sim dễ thương đang tăng nhanh chóng kể từ đó, bởi vì việc thu 
 
 ## 1 / Khái niệm về số đẹp
 
-Hiện nay, trong thế giới của người kinh doanh, thu thập, cũng như sử dụng một số đẹp của sim, có rất nhiều khái niệm khác nhau trên điện thoại sim đẹp.
+Hiện nay, trong thế giới của người kinh doanh, thu thập, cũng như sử dụng một số đẹp của [sim](https://vi.wikipedia.org/wiki/SIM_(%C4%91i%E1%BB%87n_tho%E1%BA%A1i)), có rất nhiều khái niệm khác nhau trên điện thoại sim đẹp.
 
 Đối với nhiều người, một số điện thoại dễ nhớ hơn, với cùng một số lặp lại, tạo ra các cặp số sim taxi , hoặc các sim đơn giản để đọc dể nhớ là khá hot. Và họ sẽ không ngần ngại chi tiêu một khoản tiền nhỏ để sở hữu sim đẹp.
 
